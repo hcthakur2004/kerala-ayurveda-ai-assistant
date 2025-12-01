@@ -1,0 +1,50 @@
+[
+  {
+    "id": "doc_foundations",
+    "title": "Ayurveda Foundations",
+    "type": "concept",
+    "content": "Ayurveda is a traditional system of health focusing on balance. The Tridosha Model: Vata (movement, air), Pitta (transformation, fire), Kapha (structure, earth). Imbalance causes discomfort. We focus on supporting natural processes, not curing disease. Avoid language like 'Miracle Cure'."
+  },
+  {
+    "id": "doc_style_guide",
+    "title": "Content Style Guide",
+    "type": "guide",
+    "content": "Brand Voice: Warm, reassuring, grounded, precise. Phrases to use: 'Gentle support', 'Traditionally used'. Phrases to avoid: 'Guaranteed results', 'Cure'. Medical Boundaries: Never prescribe dosage. Always include safety notes. Use plain English."
+  },
+  {
+    "id": "prod_ashwagandha",
+    "title": "Ashwagandha Stress Balance Tablets",
+    "type": "product",
+    "content": "Category: Stress & Sleep. Key Herb: Ashwagandha root. Positioning: Daily support for stress resilience and restful sleep. Safety: Not for pregnancy. Caution with thyroid/autoimmune conditions. Key message: Resilience, not sedation."
+  },
+  {
+    "id": "prod_brahmi",
+    "title": "Brahmi Tailam (Head Oil)",
+    "type": "product",
+    "content": "Category: Topical Oil. Key Herbs: Brahmi, Amla. Positioning: Calming head oil for relaxation, scalp nourishment, and evening wind-down. Good for Vata soothing. Safety: External use only."
+  },
+  {
+    "id": "prod_triphala",
+    "title": "Triphala Capsules",
+    "type": "product",
+    "content": "Category: Digestive Support. Key Herbs: Amalaki, Bibhitaki, Haritaki. Positioning: Gentle daily support for digestion and regularity. Not a harsh detox. Safety: Consult doctor if pregnant or chronic condition."
+  },
+  {
+    "id": "prog_stress",
+    "title": "Stress Support Clinic Program",
+    "type": "program",
+    "content": "Components: Initial Consultation, Abhyanga (massage), Shirodhara (oil flow), Home Routine. Focus: Nervous system soothing. Disclaimer: Not a psychiatric service."
+  },
+  {
+    "id": "faq_general",
+    "title": "General FAQ",
+    "type": "faq",
+    "content": "Is it safe with modern medicine? Consult doctor. Timelines: Weeks to months, not overnight. Natural does not mean safe for everyone. Herbs are active substances."
+  },
+  {
+    "id": "prod_catalog_summary",
+    "title": "Product Catalog Summary",
+    "type": "catalog",
+    "content": "KA-P004: Joint Ease (Joint support, Guggulu). KA-P005: Calm Evening Tea (Relaxation, Chamomile). KA-P006: Liver Care Tonic (Liver health, Bhumyamalaki). KA-P007: Daily Immunity Churna (Immunity, Guduchi). KA-P008: Women’s Balance Support (Hormonal, Shatavari)."
+  }
+]

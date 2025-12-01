@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala Ayurveda | Internal AI Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.2/marked.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body class="h-screen flex flex-col overflow-hidden bg-slate-50 font-sans">
+
+    <!-- Header -->
+    <header class="bg-[#2F5233] text-white p-4 shadow-lg flex justify-between items-center z-10">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#2F5233] font-bold text-xl font-serif">KA</div>
+            <div>
+                <h1 class="text-xl font-bold tracking-wide font-serif">Kerala Ayurveda</h1>
+                <p class="text-xs text-green-200 uppercase tracking-widest">Internal Knowledge Assistant</p>
+            </div>
+        </div>
+        <div class="text-xs text-green-200">
+            <span id="connection-status" class="flex items-center gap-2">
+                <span class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span> Connecting to backend...
+            </span>
+        </div>
+    </header>
+
+    <!-- Chat Area -->
+    <main class="flex-1 flex flex-col relative w-full max-w-4xl mx-auto bg-white shadow-xl my-0 md:my-4 rounded-none md:rounded-lg overflow-hidden">
+        <div id="chat-container" class="flex-1 overflow-y-auto p-6 space-y-6">
+            <!-- Welcome Message -->
+            <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-[#2F5233] flex-shrink-0 flex items-center justify-center text-white text-xs">AI</div>
+                <div class="bg-white border border-gray-200 rounded-2xl rounded-tl-none p-5 shadow-sm max-w-[85%]">
+                    <h3 class="font-bold text-gray-800 mb-2 font-serif">Namaste!</h3>
+                    <p class="text-gray-600 text-sm">I am ready to assist. I am connected to the secure Python backend.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="bg-white p-4 border-t border-gray-100">
+            <div class="relative flex items-end gap-2 border border-gray-300 rounded-xl px-4 py-3 bg-gray-50 focus-within:ring-2 focus-within:ring-green-500">
+                <textarea id="user-input" rows="1" class="w-full bg-transparent border-none focus:ring-0 resize-none max-h-32 text-gray-700 placeholder-gray-400" placeholder="Ask about products, doshas, or treatments..."></textarea>
+                <button onclick="sendMessage()" id="send-btn" class="mb-1 text-green-700 hover:text-green-800 transition">
+                    <i class="fas fa-paper-plane text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
